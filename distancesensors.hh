@@ -1,29 +1,20 @@
 #ifndef DISTANCESENSORS_HH
 #define DISTANCESENSORS_HH
 
-#include "tcpserv.hh"
 #include <QWidget>
 
-/**
- * @file distancesensors.hh
- * @brief Definition of the DistanceSensors class
- *
- * This file contains the class definition.
- */
-
-namespace Ui {
-class DistanceSensors;
-}
+class QLabel;
 
 /**
  * @file distancesensors.hh
  * @brief Definition of the DistanceSensors class
- *
- * This file contains the class definition.
  */
 
 /**
- * @brief Models the concept of distance sensors
+ * @brief Top view of the robot with its three distance sensors, plus the pose readout
+ *
+ * The distance diagram is the widget itself; the pose readout (X, Y, angle)
+ * is a separate child returned by poseWidget() so it can sit in its own panel.
  */
 class DistanceSensors : public QWidget
 {
@@ -35,43 +26,26 @@ public:
      * @param parent - the parent widget
      */
     explicit DistanceSensors(QWidget *parent = nullptr);
-    /**
-     * @brief Destroys the DistanceSensors object
-     */
-    ~DistanceSensors();
+    ~DistanceSensors() override;
+
+    /** @brief Widget with the X, Y and angle readouts. */
+    QWidget *poseWidget() const { return m_pose; }
+
+    QSize sizeHint() const override { return {360, 260}; }
 
 public slots:
-    /**
-     * @brief Sets the Sharp sensor value
-     * @param value - the sensor value
-     */
+    /** @brief Sets the Sharp (front) sensor value [cm] */
     void setSharpValue(int value);
-    /**
-     * @brief Sets the ToF1 sensor value
-     * @param value - the sensor value
-     */
+    /** @brief Sets the ToF1 (left) sensor value [cm] */
     void setTof1Value(int value);
-    /**
-     * @brief Sets the ToF2 sensor value
-     * @param value - the sensor value
-     */
+    /** @brief Sets the ToF2 (right) sensor value [cm] */
     void setTof2Value(int value);
-    /**
-     * @brief Sets the X coordinate value
-     * @param value - the X coordinate value
-     */
+    /** @brief Sets the X coordinate value [m] */
     void setXValue(float value);
-    /**
-     * @brief Sets the Y coordinate value
-     * @param value - the Y coordinate value
-     */
+    /** @brief Sets the Y coordinate value [m] */
     void setYValue(float value);
-    /**
-     * @brief Sets the angle value
-     * @param value - the angle value
-     */
+    /** @brief Sets the angle value [rad] */
     void setAngleValue(float value);
-    // void sendCoordinates(float x, float y, TcpServ *t);
 
 signals:
     /**
@@ -80,8 +54,17 @@ signals:
      */
     void valueChanged(int newValue);
 
+protected:
+    void paintEvent(QPaintEvent *) override;
+
 private:
-    Ui::DistanceSensors *ui;
+    int m_front = 4;
+    int m_left = 2;
+    int m_right = 2;
+    QWidget *m_pose;
+    QLabel *m_x;
+    QLabel *m_y;
+    QLabel *m_angle;
 };
 
 #endif // DISTANCESENSORS_HH

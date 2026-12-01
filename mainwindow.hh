@@ -62,6 +62,7 @@ private slots:
 private:
     Ui::MainWindow *ui;
     QTranslator translator;
+    Canvas *m_canvas = nullptr;
     void retranslateUi();
 
 };

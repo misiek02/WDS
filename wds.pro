@@ -12,6 +12,12 @@ SOURCES += \
     accelerationchart.cpp \
     canvas.cpp \
     distancesensors.cpp \
+    panel.cpp \
+    proximityview.cpp \
+    rovermap.cpp \
+    rovertelemetry.cpp \
+    roverview.cpp \
+    theme.cpp \
     gyroscope.cpp \
     main.cpp \
     mainwindow.cpp \
@@ -23,6 +29,12 @@ HEADERS += \
     accelerationchart.hh \
     canvas.hh \
     distancesensors.hh \
+    panel.hh \
+    proximityview.hh \
+    rovermap.hh \
+    rovertelemetry.hh \
+    roverview.hh \
+    theme.hh \
     gyroscope.hh \
     mainwindow.hh \
     speedometer.hh \
@@ -31,13 +43,13 @@ HEADERS += \
 
 FORMS += \
     accelerationchart.ui \
-    distancesensors.ui \
     gyroscope.ui \
     mainwindow.ui \
     model3d.ui \
     tcpserv.ui
 
-TRANSLATIONS = languages/translation_pl.ts
+TRANSLATIONS = languages/translation_pl.ts \
+               languages/translation_jp.ts
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin

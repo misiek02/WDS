@@ -4,23 +4,31 @@
 #include <QVBoxLayout>
 #include "canvas.hh"
 
+#include <QToolButton>
+
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent)
     , ui(new Ui::MainWindow)
 {
     ui->setupUi(this);
-    setMinimumSize(800, 775);
-
-    QWidget *centralWidget = new QWidget(this);
-    QHBoxLayout *mainLayout = new QHBoxLayout(centralWidget);
+    setWindowTitle(tr("KOTY — robot ground station"));
+    setMinimumSize(1100, 720);
+    resize(1440, 900);
 
     Canvas *canvas = new Canvas(this);
+    m_canvas = canvas;
     canvas->setSizePolicy(QSizePolicy::Expanding, QSizePolicy::Expanding);
+    setCentralWidget(canvas);
 
-    mainLayout->addWidget(canvas);
-    centralWidget->setLayout(mainLayout);
-
-    setCentralWidget(centralWidget);
+    // The language menu lives in the top bar instead of a separate menu bar strip.
+    menuBar()->hide();
+    auto *language = new QToolButton(canvas);
+    language->setObjectName("TopBarMenu");
+    language->setText(ui->menuLanguage->title());
+    language->setMenu(ui->menuLanguage);
+    language->setPopupMode(QToolButton::InstantPopup);
+    language->setCursor(Qt::PointingHandCursor);
+    canvas->addTopBarWidget(language);
 }
 
 
@@ -38,32 +46,26 @@ void MainWindow::on_actionEnglish_triggered()
 {
     qApp->removeTranslator(&translator);
     retranslateUi();
-    QMessageBox::information(this,tr("Language"), tr("Language changed"), QMessageBox::Ok);
 }
 
 
 void MainWindow::on_actionPolski_triggered()
 {
-    if(translator.load(":/i18n/translation_pl.ts")){
+    if (translator.load(":/i18n/translation_pl")) {
         qApp->installTranslator(&translator);
         retranslateUi();
-        QMessageBox::information(this,tr("Język"), tr("Zmieniono język"), QMessageBox::Ok);
-    }
-    else{
-        QMessageBox::information(this,tr("Język"), tr("Blad"), QMessageBox::Ok);
+    } else {
+        m_canvas->showNotice(tr("Couldn't load the Polish translation"));
     }
 }
 
 
 void MainWindow::on_action_triggered()
 {
-    if(translator.load(":/i18n/translation_jp.ts")){
+    if (translator.load(":/i18n/translation_jp")) {
         qApp->installTranslator(&translator);
         retranslateUi();
-        QMessageBox::information(this,tr("言語"), tr("言語が変更されました"), QMessageBox::Ok);
-    }
-    else{
-        QMessageBox::information(this,tr("言語"), tr("間違い"), QMessageBox::Ok);
+    } else {
+        m_canvas->showNotice(tr("Couldn't load the Japanese translation"));
     }
 }
-

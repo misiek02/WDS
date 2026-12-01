@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/">
+        <file>languages/pl.png</file>
+        <file>languages/uk.png</file>
+        <file>languages/jpn.jpg</file>
+        <file>assets/robot.obj</file>
+        <file>assets/chevron-down.svg</file>
+        <file>assets/fonts/Inter-Regular.ttf</file>
+        <file>assets/fonts/Inter-Medium.ttf</file>
+        <file>assets/fonts/Inter-SemiBold.ttf</file>
+    </qresource>
+</RCC>

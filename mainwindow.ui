@@ -32,19 +32,10 @@
    </widget>
    <addaction name="menuLanguage"/>
   </widget>
-  <widget class="QToolBar" name="mainToolBar">
-   <attribute name="toolBarArea">
-    <enum>TopToolBarArea</enum>
-   </attribute>
-   <attribute name="toolBarBreak">
-    <bool>false</bool>
-   </attribute>
-  </widget>
-  <widget class="QStatusBar" name="statusBar"/>
   <action name="actionEnglish">
    <property name="icon">
     <iconset>
-     <normaloff>languages/uk.png</normaloff>languages/uk.png</iconset>
+     <normaloff>:/languages/uk.png</normaloff>:/languages/uk.png</iconset>
    </property>
    <property name="text">
     <string>English</string>
@@ -53,7 +44,7 @@
   <action name="actionPolski">
    <property name="icon">
     <iconset>
-     <normaloff>languages/pl.png</normaloff>languages/pl.png</iconset>
+     <normaloff>:/languages/pl.png</normaloff>:/languages/pl.png</iconset>
    </property>
    <property name="text">
     <string>Polski</string>

@@ -7,6 +7,8 @@
 #include <QLineEdit>
 #include <QPushButton>
 #include <QVector>
+#include <QHash>
+#include "rovertelemetry.hh"
 // https://www.youtube.com/watch?v=YIsALDZEQ7o&t=912s
 
 
@@ -30,6 +32,21 @@ public:
      * @brief Checks if server is active
      */
     bool isActive() const;
+
+    /**
+     * @brief Checks if the TCP socket is listening on port 8080
+     */
+    bool isListening() const;
+
+    /**
+     * @brief True when the last attempt to listen on port 8080 failed (port taken)
+     */
+    bool listenFailed() const { return m_listenFailed; }
+
+    /**
+     * @brief Checks if at least one robot (client socket) is connected
+     */
+    bool hasClient() const;
 
     /**
      * @brief Starts the server
@@ -95,6 +112,28 @@ signals:
      * @param value - new speed data - float
      */
     void valueSpeedChanged(float value);
+
+    /**
+     * @brief Emitted when a robot connects or disconnects
+     */
+    void clientsChanged();
+
+    /**
+     * @brief A Mars rover simulator introduced itself (world, rover geometry, sensors)
+     */
+    void roverHello(const RoverHello &hello);
+
+    /**
+     * @brief New telemetry frame from the Mars rover simulator
+     */
+    void roverTelemetry(const RoverTelemetry &frame);
+
+public slots:
+    /**
+     * @brief Sends one command line (e.g. "auto", "drive 20") to every connected robot
+     */
+    void sendCommand(const QString &line);
+
 private slots:
     /**
      * @brief Slot to handle new incoming connections
@@ -126,7 +165,10 @@ private:
     QLineEdit *yEdit;                          ///< Line edit for Y coordinate input
     QPushButton *sendButton;                   ///< Button to send data
     QVector<QTcpSocket*> Client_Connection_List; ///< List of client connections
+    QHash<QTcpSocket*, QByteArray> m_pending;  ///< Incomplete line per client
+    void handleLine(const QByteArray &line);
     bool active; // Server active status
+    bool m_listenFailed = false;
 };
 
 #endif // TCPSERV_HH

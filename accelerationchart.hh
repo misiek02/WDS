@@ -8,6 +8,8 @@
 #include <QtCharts/QValueAxis>
 #include <QTimer>
 #include <QDateTime>
+#include <QVector>
+#include <QPointF>
 
 class AccelerationChart : public QObject {
     Q_OBJECT
@@ -36,11 +38,15 @@ private:
     QChart *chart; /**< Chart object variable*/
     QLineSeries *series;/**< First line on graph variable*/
     QLineSeries *series2;/**< Second line on graph variable*/
-    QDateTimeAxis *axisX;/**< Vertical axis variable*/
+    QValueAxis *axisX;/**< Time axis, seconds relative to now (-10..0) */
     QValueAxis *axisY;/**< Horisontal axis variable*/
     QChartView *chartView;/**< Chart display variable*/
     QTimer *timer;/**< Time variable*/
     QDateTime startTime; //**< Declaration of startTime variable*/
+    QVector<QPointF> bufX; /**< (epoch ms, value) samples for X */
+    QVector<QPointF> bufY; /**< (epoch ms, value) samples for Y */
+    void push(QVector<QPointF> &buf, float value);
+    void redraw();
 };
 
 #endif // ACCELERATIONCHART_HH

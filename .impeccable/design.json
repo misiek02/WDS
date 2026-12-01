@@ -1,0 +1,476 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T07:41:38+00:00",
+  "title": "Design System: KOTY",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Ground Black",
+        "canonical": "#101216",
+        "oklch": "oklch(18.2% 0.009 264)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#242528",
+          "#404246",
+          "#5f6166",
+          "#808288",
+          "#a3a5aa",
+          "#c7c9cd",
+          "#edeef2"
+        ]
+      },
+      "bar": {
+        "role": "neutral",
+        "displayName": "Bar Black",
+        "canonical": "#15171c",
+        "oklch": "oklch(20.5% 0.010 268)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#242528",
+          "#404246",
+          "#5f6167",
+          "#808289",
+          "#a2a5ab",
+          "#c7c9ce",
+          "#edeef3"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel Slate",
+        "canonical": "#191c22",
+        "oklch": "oklch(22.6% 0.013 264)",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#232529",
+          "#3f4247",
+          "#5e6168",
+          "#7f828a",
+          "#a2a5ac",
+          "#c6c9cf",
+          "#eceef4"
+        ]
+      },
+      "panel-raised": {
+        "role": "neutral",
+        "displayName": "Raised Slate",
+        "canonical": "#21252c",
+        "oklch": "oklch(26.3% 0.014 262)",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#232529",
+          "#3f4248",
+          "#5d6169",
+          "#7e838b",
+          "#a1a5ad",
+          "#c5c9d0",
+          "#ebeff4"
+        ]
+      },
+      "raised-hover": {
+        "role": "neutral",
+        "displayName": "Raised Hover",
+        "canonical": "#2a2f38",
+        "oklch": "oklch(30.4% 0.018 262)",
+        "tonalRamp": [
+          "#090b0f",
+          "#22252a",
+          "#3e4249",
+          "#5c616a",
+          "#7d838d",
+          "#a0a5af",
+          "#c5c9d2",
+          "#ebeff6"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#2a2f37",
+        "oklch": "oklch(30.4% 0.016 260)",
+        "tonalRamp": [
+          "#090b0e",
+          "#22252a",
+          "#3e4248",
+          "#5d6269",
+          "#7d838c",
+          "#a0a5ae",
+          "#c5c9d1",
+          "#ebeff5"
+        ]
+      },
+      "track": {
+        "role": "neutral",
+        "displayName": "Track Slate",
+        "canonical": "#2c313a",
+        "oklch": "oklch(31.2% 0.018 262)",
+        "tonalRamp": [
+          "#090b0f",
+          "#22252a",
+          "#3e4249",
+          "#5c616a",
+          "#7d838d",
+          "#a0a5af",
+          "#c5c9d2",
+          "#ebeff6"
+        ]
+      },
+      "grid": {
+        "role": "neutral",
+        "displayName": "Grid Slate",
+        "canonical": "#24282f",
+        "oklch": "oklch(27.6% 0.014 262)",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#232529",
+          "#3f4248",
+          "#5d6168",
+          "#7e838b",
+          "#a1a5ad",
+          "#c5c9d0",
+          "#ebeff4"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Ice Text",
+        "canonical": "#e3e6ec",
+        "oklch": "oklch(92.4% 0.009 265)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#242528",
+          "#404246",
+          "#5f6166",
+          "#808288",
+          "#a3a5aa",
+          "#c7c9cd",
+          "#edeef2"
+        ]
+      },
+      "text-muted": {
+        "role": "neutral",
+        "displayName": "Muted Grey-Blue",
+        "canonical": "#8d96a5",
+        "oklch": "oklch(67.1% 0.025 261)",
+        "tonalRamp": [
+          "#080b10",
+          "#21252c",
+          "#3d424c",
+          "#5a626e",
+          "#7a8391",
+          "#9ea6b3",
+          "#c3cad5",
+          "#e9eff9"
+        ]
+      },
+      "text-faint": {
+        "role": "neutral",
+        "displayName": "Faint Grey-Blue",
+        "canonical": "#5d6572",
+        "oklch": "oklch(50.5% 0.023 260)",
+        "tonalRamp": [
+          "#090b10",
+          "#21252c",
+          "#3d424b",
+          "#5b626d",
+          "#7b8390",
+          "#9ea6b2",
+          "#c3cad4",
+          "#e9eff8"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Telemetry Blue",
+        "canonical": "#4c8dff",
+        "oklch": "oklch(65.8% 0.182 261)",
+        "tonalRamp": [
+          "#00052e",
+          "#001f59",
+          "#113d88",
+          "#265cba",
+          "#3e7dec",
+          "#6aa3ff",
+          "#97c9ff",
+          "#c5f0ff"
+        ]
+      },
+      "accent-hover": {
+        "role": "primary",
+        "displayName": "Telemetry Blue Light",
+        "canonical": "#669eff",
+        "oklch": "oklch(70.4% 0.155 261)",
+        "tonalRamp": [
+          "#000729",
+          "#062252",
+          "#1b3f7e",
+          "#315ead",
+          "#4a7fdd",
+          "#74a5f8",
+          "#9fcaff",
+          "#ccf0ff"
+        ]
+      },
+      "series-y": {
+        "role": "secondary",
+        "displayName": "Signal Amber",
+        "canonical": "#f0a43c",
+        "oklch": "oklch(77.6% 0.145 70)",
+        "tonalRamp": [
+          "#1c0300",
+          "#3f1a00",
+          "#653400",
+          "#8d5100",
+          "#b77000",
+          "#d69643",
+          "#f5bd7b",
+          "#ffe5af"
+        ]
+      },
+      "ok": {
+        "role": "tertiary",
+        "displayName": "Running Green",
+        "canonical": "#3cb786",
+        "oklch": "oklch(69.9% 0.131 163)",
+        "tonalRamp": [
+          "#001204",
+          "#003019",
+          "#005132",
+          "#00754e",
+          "#0c9a6b",
+          "#5abb90",
+          "#8eddb7",
+          "#c0ffdf"
+        ]
+      },
+      "stopped": {
+        "role": "tertiary",
+        "displayName": "Stop Red",
+        "canonical": "#e55356",
+        "oklch": "oklch(63.9% 0.181 23)",
+        "tonalRamp": [
+          "#250000",
+          "#4e0008",
+          "#7a151d",
+          "#a92e34",
+          "#d9494d",
+          "#f77977",
+          "#ffa6a1",
+          "#ffd2cd"
+        ]
+      },
+      "series-x": {
+        "role": "primary",
+        "displayName": "Telemetry Blue (series X)",
+        "canonical": "#4c8dff",
+        "tonalRamp": [
+          "#00052e",
+          "#001f59",
+          "#113d88",
+          "#265cba",
+          "#3e7dec",
+          "#6aa3ff",
+          "#97c9ff",
+          "#c5f0ff"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "readout": {
+        "displayName": "Readout",
+        "purpose": "Live values: pose stats 22px; distance readings 20px; gauge readout scales with the dial (min 22px)."
+      },
+      "app-name": {
+        "displayName": "App name",
+        "purpose": "KOTY in the top bar."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Panel titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Application default, subtitle, buttons."
+      },
+      "status": {
+        "displayName": "Status",
+        "purpose": "Status pill text."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Panel meta, captions, units, legend."
+      },
+      "axis": {
+        "displayName": "Axis",
+        "purpose": "Chart axis labels, range hints, gauge tick labels."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "gauge-needle-ease",
+        "value": "exponential approach, 20% of remaining distance per 16 ms frame; snaps under 0.05",
+        "purpose": "Speed gauge needle and arc follow the value smoothly."
+      },
+      {
+        "name": "notice-duration",
+        "value": "5000ms",
+        "purpose": "Transient notice shown in the status pill before it returns to the live state."
+      },
+      {
+        "name": "chart-animation",
+        "value": "none",
+        "purpose": "Chart redraws without animation."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "minimum-window",
+        "value": "1100x720"
+      },
+      {
+        "name": "default-window",
+        "value": "1440x900"
+      }
+    ],
+    "depth": {
+      "strategy": "tonal",
+      "statusPillFillAlpha": 0.12,
+      "statusPillEdgeAlpha": 0.35,
+      "modelLighting": "key directional white 0.6 from (-0.6,-0.8,-0.5); fill directional #c8c8c8 0.22 from (0.7,-0.2,0.6); clear colour panel"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The single accent action, e.g. Start server.",
+      "html": "<button class=\"ds-btn-primary\">Start server</button>",
+      "css": ".ds-btn-primary { font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 600; background: #4c8dff; color: #fff; border: 1px solid #4c8dff; border-radius: 6px; padding: 7px 16px; min-width: 124px; cursor: pointer; } .ds-btn-primary:hover { background: #669eff; border-color: #669eff; } .ds-btn-primary:active { background: #4c8dff; } .ds-btn-primary:focus-visible { outline: none; border-color: #fff; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Default button; the server toggle while a robot is connected and the server is not active.",
+      "html": "<button class=\"ds-btn-secondary\">Start server</button>",
+      "css": ".ds-btn-secondary { font-family: Inter, system-ui, sans-serif; font-size: 13px; background: #21252c; color: #e3e6ec; border: 1px solid #2a2f37; border-radius: 6px; padding: 7px 16px; cursor: pointer; } .ds-btn-secondary:hover { background: #2a2f38; } .ds-btn-secondary:active { background: #2a2f37; } .ds-btn-secondary:focus-visible { outline: none; border-color: #4c8dff; } .ds-btn-secondary:disabled { color: #5d6572; }"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Stop server: transparent until hovered, then red.",
+      "html": "<button class=\"ds-btn-danger\">Stop server</button>",
+      "css": ".ds-btn-danger { font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 600; background: transparent; color: #e3e6ec; border: 1px solid #2a2f37; border-radius: 6px; padding: 7px 16px; cursor: pointer; } .ds-btn-danger:hover { border-color: #e55356; color: #e55356; } .ds-btn-danger:focus-visible { outline: none; border-color: #4c8dff; }"
+    },
+    {
+      "name": "Status Pill",
+      "kind": "chip",
+      "refersTo": "status-pill",
+      "description": "Connection state in colour and words; transient notices show here in red for 5 s.",
+      "html": "<div style=\"display:flex;gap:8px\"><span class=\"ds-pill ds-pill-ok\"><i></i>Robot connected</span><span class=\"ds-pill ds-pill-stopped\"><i></i>Server stopped</span></div>",
+      "css": ".ds-pill { font-family: Inter, system-ui, sans-serif; display: inline-flex; align-items: center; gap: 8px; height: 30px; box-sizing: border-box; padding: 0 12px 0 11px; border-radius: 9999px; font-size: 13px; font-weight: 500; color: #e3e6ec; border: 1px solid; } .ds-pill i { width: 8px; height: 8px; border-radius: 50%; } .ds-pill-ok { background: rgba(60,183,134,0.12); border-color: rgba(60,183,134,0.35); } .ds-pill-ok i { background: #3cb786; } .ds-pill-stopped { background: rgba(229,83,86,0.12); border-color: rgba(229,83,86,0.35); } .ds-pill-stopped i { background: #e55356; }"
+    },
+    {
+      "name": "Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Every dashboard view sits in one: title left, muted meta right.",
+      "html": "<section class=\"ds-panel\"><header><span class=\"ds-panel-title\">Speed</span><span class=\"ds-panel-meta\">0–100 mm/s</span></header><div class=\"ds-panel-body\">Body</div></section>",
+      "css": ".ds-panel { font-family: Inter, system-ui, sans-serif; background: #191c22; border: 1px solid #2a2f37; border-radius: 8px; padding: 12px 16px 16px; color: #e3e6ec; width: 320px; } .ds-panel header { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 12px; } .ds-panel-title { font-size: 13px; font-weight: 600; } .ds-panel-meta { font-size: 12px; color: #8d96a5; } .ds-panel-body { font-size: 13px; color: #8d96a5; }"
+    },
+    {
+      "name": "Top Bar",
+      "kind": "nav",
+      "refersTo": "top-bar",
+      "description": "56px bar: name and subtitle left; language menu, status pill and server toggle right.",
+      "html": "<div class=\"ds-topbar\"><b>KOTY</b><span class=\"ds-topbar-meta\">Robot ground station · TCP port 8080</span><span style=\"flex:1\"></span><button class=\"ds-topbar-menu\">Language<svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\"><path d=\"M2 3.75 5 6.75 8 3.75\" fill=\"none\" stroke=\"#8d96a5\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><span class=\"ds-topbar-pill\"><i></i>Server running</span><button class=\"ds-topbar-btn\">Stop server</button></div>",
+      "css": ".ds-topbar { font-family: Inter, system-ui, sans-serif; display: flex; align-items: center; gap: 12px; height: 56px; padding: 0 16px 0 20px; background: #15171c; border-bottom: 1px solid #2a2f37; color: #e3e6ec; font-size: 13px; } .ds-topbar b { font-size: 16px; font-weight: 600; margin-right: 4px; } .ds-topbar-meta { color: #8d96a5; } .ds-topbar-menu { font: inherit; display: inline-flex; align-items: center; gap: 8px; color: #8d96a5; background: transparent; border: 1px solid transparent; border-radius: 6px; padding: 6px 9px 6px 10px; cursor: pointer; } .ds-topbar-menu:hover, .ds-topbar-menu:focus-visible { outline: none; color: #e3e6ec; background: #21252c; border-color: #2a2f37; } .ds-topbar-pill { display: inline-flex; align-items: center; gap: 8px; height: 30px; box-sizing: border-box; padding: 0 12px 0 11px; border-radius: 9999px; font-weight: 500; background: rgba(60,183,134,0.12); border: 1px solid rgba(60,183,134,0.35); } .ds-topbar-pill i { width: 8px; height: 8px; border-radius: 50%; background: #3cb786; } .ds-topbar-btn { font: inherit; font-weight: 600; min-width: 124px; background: transparent; color: #e3e6ec; border: 1px solid #2a2f37; border-radius: 6px; padding: 7px 16px; cursor: pointer; } .ds-topbar-btn:hover { border-color: #e55356; color: #e55356; }"
+    },
+    {
+      "name": "Menu",
+      "kind": "nav",
+      "refersTo": "menu",
+      "description": "Language popup from the top-bar menu button.",
+      "html": "<div class=\"ds-menu\"><div class=\"ds-menu-item\">English</div><div class=\"ds-menu-item ds-sel\">Polski</div><div class=\"ds-menu-item\">日本語</div></div>",
+      "css": ".ds-menu { font-family: Inter, system-ui, sans-serif; font-size: 13px; width: 160px; background: #21252c; color: #e3e6ec; border: 1px solid #2a2f37; border-radius: 6px; padding: 4px; } .ds-menu-item { padding: 6px 24px 6px 10px; border-radius: 4px; cursor: pointer; } .ds-menu-item:hover, .ds-menu-item.ds-sel { background: #4c8dff; color: #fff; }"
+    },
+    {
+      "name": "Stat Cells",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Pose readout: muted caption with unit, tabular value with two decimals.",
+      "html": "<div class=\"ds-stats\"><div><span>X position [m]</span><b>1.36</b></div><div><span>Y position [m]</span><b>0.87</b></div><div><span>Angle [rad]</span><b>0.52</b></div></div>",
+      "css": ".ds-stats { font-family: Inter, system-ui, sans-serif; display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 24px; width: 340px; } .ds-stats div { display: flex; flex-direction: column; gap: 2px; } .ds-stats span { font-size: 12px; color: #8d96a5; } .ds-stats b { font-size: 22px; font-weight: 600; color: #e3e6ec; font-feature-settings: 'tnum' 1; }"
+    },
+    {
+      "name": "Value Bar",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Distance bar: round-capped track with a blue fill, reading above.",
+      "html": "<div class=\"ds-bar\"><div class=\"ds-bar-read\"><b>94</b><span>Left · cm</span></div><div class=\"ds-bar-track\"><div class=\"ds-bar-fill\" style=\"width:46%\"></div></div></div>",
+      "css": ".ds-bar { font-family: Inter, system-ui, sans-serif; width: 200px; } .ds-bar-read b { display: block; font-size: 20px; font-weight: 600; color: #e3e6ec; font-feature-settings: 'tnum' 1; } .ds-bar-read span { font-size: 12px; color: #8d96a5; } .ds-bar-track { margin-top: 6px; height: 8px; border-radius: 9999px; background: #2c313a; } .ds-bar-fill { height: 100%; border-radius: 9999px; background: #4c8dff; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Bench Instrument",
+    "overview": "KOTY is the category standard, on purpose: a dark telemetry dashboard at the craft level of Foxglove Studio or Grafana, read up close on a laptop next to a driving robot. A cool near-black ground carries a top bar and a grid of slightly lifted panels; inside them, live numbers in tabular Inter and a few painted instruments (arc gauge, top-view distance bars, a two-series chart, a lit 3D model). One blue accent marks the primary action and every value fill. Everything else is grey-blue.\n\nThe system refuses two things it replaced or could have become: the grey stock-Qt pile of LCD widgets and modal popups, and the sci-fi HUD costume of neon, glow and scanlines. Depth comes from three close tonal steps and 1px borders, never shadows. State is told by colour (green running, red stopped), by text in the status pill, and by which button carries the accent; nothing interrupts the user with a dialog.\n\nDensity is moderate: 12px gutters, 16px panel padding, 13px body. The numbers are the largest type on screen; titles are small and quiet so the readings lead.",
+    "keyCharacteristics": [
+      "Cool near-black ground with tonal panel lift and 1px borders; flat, no shadow or glow.",
+      "One blue accent for primary action and value fills; amber only as the second chart series.",
+      "Inter everywhere; tabular figures for every live number and axis label.",
+      "Units always visible beside or under the value, in muted text.",
+      "Status by colour plus words in a pill; notices are transient, never modal."
+    ],
+    "rules": [
+      {
+        "name": "The One Blue Rule",
+        "body": "Blue means \"act here\" or \"this is the value\". It fills the primary button, gauge arc and bars, and nothing decorative.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two-State Rule",
+        "body": "Status is binary: green for running/connected, red for stopped/unavailable/notice. There is no grey \"idle\" state; a stopped server is a fact worth seeing.",
+        "section": "colors"
+      },
+      {
+        "name": "The Accent Steps Aside Rule",
+        "body": "When a robot is connected and the server is not active, the server toggle drops to the secondary style, so the accent never pulls attention away from live data. While the server is active the toggle uses the danger style (transparent, red on hover); otherwise it is primary blue.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Numbers Rule",
+        "body": "Every number that changes live, and every scale label, uses tabular figures so digits do not jitter.",
+        "section": "typography"
+      },
+      {
+        "name": "The Unit Beside Value Rule",
+        "body": "A value never stands alone: units sit in muted meta text under or next to it (\"mm/s\", \"Front · cm\", \"[m]\", \"last 10 s · G\").",
+        "section": "typography"
+      },
+      {
+        "name": "The Hairline Not Shadow Rule",
+        "body": "A surface separates from what is behind it by one tonal step and a 1px border. Never add a drop shadow or outer glow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** put every new view inside a Panel: 8px radius, 1px Hairline, Panel Slate, title left and units or hint as meta right.",
+      "**Do** use Telemetry Blue for value fills and the single primary action; use Signal Amber only as a second data series.",
+      "**Do** set every live number in tabular Inter and show its unit in muted 12px text.",
+      "**Do** report state and failures through the status pill (green or red, plus words); clear transient notices after 5 seconds.",
+      "**Do** keep 12px gutters and the 4/8/12/16/20/24px spacing steps.",
+      "**Do** drop the server toggle to the secondary style while a robot is connected and the server is not active."
+    ],
+    "donts": [
+      "**Don't** add drop shadows, outer glows, neon or scanline effects; separation is tonal step plus 1px border.",
+      "**Don't** use grey as a status colour; status is green or red only.",
+      "**Don't** open modal dialogs for notices or errors that the status pill can carry.",
+      "**Don't** introduce a second accent colour on controls, or put amber on anything but a data series.",
+      "**Don't** bring back the stock menu bar or LCD number widgets."
+    ]
+  }
+}

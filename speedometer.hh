@@ -3,19 +3,14 @@
 
 #include <QWidget>
 #include <QTimer>
-#include <QSlider>
-#include <QLabel>
 
 /**
  * @file speedometer.hh
  * @brief Definition of the Speedometer class
- *
- * This file contains the class definition.
  */
 
-
 /**
- * @brief Models the concept of a speedometer
+ * @brief Arc gauge showing robot speed in mm/s (0-100)
  */
 class Speedometer : public QWidget {
     Q_OBJECT
@@ -27,16 +22,23 @@ public:
      */
     void setSpeed(int speed);
 
+    /**
+     * @brief Changes the dial scale (default 0–100 mm/s)
+     * @param max - full-scale value
+     * @param tickStep - spacing of the small ticks (every second tick is major)
+     * @param labelStep - spacing of the numbers around the dial
+     * @param unit - unit shown under the readout
+     * @param decimals - decimals of the readout
+     */
+    void setScale(double max, double tickStep, double labelStep, const QString &unit, int decimals);
+
+    QSize sizeHint() const override { return {320, 240}; }
+
 private slots:
     /**
-     * @brief updateNeedle refreshes the position of the clock's needle
+     * @brief updateNeedle eases the displayed value towards the latest reading
      */
     void updateNeedle();
-    /**
-     * @brief sliderValueChanged handles the slider's value change
-     * @param value - slider's value
-     */
-    void sliderValueChanged(int value);
 public slots:
     /**
      * @brief Sets the speed
@@ -44,18 +46,21 @@ public slots:
      */
     void setSpeedValue(float value);
 
-
 protected:
     /**
-     * @brief paintEvent allows for the creation of the speedometer clock object
+     * @brief paintEvent draws the gauge
      */
     void paintEvent(QPaintEvent *) override;
 
 private:
     QTimer *m_timer;
-    QSlider *m_speedSlider;
-    int m_speed;
-    double m_angle;
+    double m_speed;     ///< latest reading (signed)
+    double m_shown;     ///< value currently drawn (eased)
+    double m_max = 100;
+    double m_tickStep = 5;
+    double m_labelStep = 20;
+    QString m_unit = "mm/s";
+    int m_decimals = 0;
 };
 
 #endif // SPEEDOMETER_HH
